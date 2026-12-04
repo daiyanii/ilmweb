@@ -9926,23 +9926,6 @@ new MutationObserver(scan).observe(document.getElementById("app"),{childList:tru
 
 /* ---------- hero: orb stage ---------- */
 .welcome-hero .halo-wrap{perspective:1100px;margin-bottom:-.4rem}
-.halo-wrap.art-on>.intro-star{display:none}
-.art-stage{--st:min(72vw,350px);position:relative;width:var(--st);height:var(--st);transform-style:preserve-3d;
-  transform:rotateX(var(--art-rx,0deg)) rotateY(var(--art-ry,0deg));transition:transform .25s ease-out;will-change:transform;touch-action:manipulation}
-.art-glow{position:absolute;inset:6%;border-radius:50%;pointer-events:none;transform:translateZ(-60px);
-  background:radial-gradient(closest-side,rgba(var(--art-edge),.34),rgba(var(--art-edge),.10) 60%,transparent 78%);filter:blur(10px)}
-.art-orb{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity 1.2s ease .35s;touch-action:manipulation}
-.art-stage.ready .art-orb{opacity:1}
-.art-floor{position:absolute;left:14%;right:14%;bottom:-3%;height:9%;border-radius:50%;pointer-events:none;
-  background:radial-gradient(closest-side,var(--art-floor),transparent);filter:blur(7px);transform:translateZ(-30px)}
-.art-orbits{position:absolute;inset:0;transform-style:preserve-3d;pointer-events:none}
-.art-orbits .o{position:absolute;inset:0;transform-style:preserve-3d;animation:artOrb var(--d) linear infinite;animation-delay:var(--dl,0s)}
-.art-orbits .o i{position:absolute;left:50%;top:50%;width:var(--s);height:var(--s);margin:calc(var(--s) / -2) 0 0 calc(var(--s) / -2);border-radius:50%;
-  background:radial-gradient(circle at 32% 26%,#fffbea 0,#ecd9a0 24%,#b8863b 58%,#4a3411 100%);
-  box-shadow:0 0 calc(var(--s) * 1.4) rgba(var(--art-edge),.45),inset -2px -3px 5px rgba(0,0,0,.35);
-  transform:translateZ(var(--r));animation:artOrbC var(--d) linear infinite;animation-delay:var(--dl,0s)}
-@keyframes artOrb{from{transform:rotateX(var(--tx)) rotateY(0deg)}to{transform:rotateX(var(--tx)) rotateY(360deg)}}
-@keyframes artOrbC{from{transform:translateZ(var(--r)) rotateY(0deg)}to{transform:translateZ(var(--r)) rotateY(-360deg)}}
 
 /* ---------- headline: editorial mask rise ---------- */
 .welcome-hero h1{position:relative;z-index:2;font-size:clamp(4.4rem,19vw,9.6rem);line-height:.92;letter-spacing:-.02em;overflow:clip;overflow-clip-margin:0;
@@ -10083,121 +10066,6 @@ function frame(){
   if(!settled)wake();
 }
 
-/* ---------- the orb: raymarched chrome sphere with two brass rings, one fragment shader ---------- */
-var VS="attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}";
-var FS=[
-"#ifdef GL_FRAGMENT_PRECISION_HIGH","precision highp float;","#else","precision mediump float;","#endif",
-"uniform vec2 uR;uniform float uT;uniform vec2 uM;uniform float uS;",
-"uniform vec3 uTop;uniform vec3 uBot;uniform vec3 uGold;",
-"mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}",
-"float tor(vec3 p,vec2 t){vec2 q=vec2(length(p.xz)-t.x,p.y);return length(q)-t.y;}",
-"vec3 xf(vec3 p){p.xz*=rot(uT*.09+uS+uM.x*.8);p.yz*=rot(uM.y*.5+.22);return p;}",
-"float dS(vec3 p){float w=.05*sin(p.x*2.6+uT*.5)*sin(p.y*2.9-uT*.4)*sin(p.z*2.4+uT*.35);return length(p)-1.+w;}",
-"float dR(vec3 p){vec3 a=p;a.xy*=rot(.42);a.xz*=rot(uT*.11);",
-" vec3 b=p;b.yz*=rot(1.18);b.xy*=rot(-.3);b.xz*=rot(-uT*.07);",
-" return min(tor(a,vec2(1.44,.05)),tor(b,vec2(1.25,.032)));}",
-"float map(vec3 p){p=xf(p);return min(dS(p),dR(p));}",
-"vec3 env(vec3 d){",
-" float az=atan(d.z,d.x)+uT*.06+uS*.6;",
-" vec3 c=mix(uBot,uTop,smoothstep(-.55,.85,d.y));",
-" float k=cos(az*8.);",
-" float box=smoothstep(.84,.97,k)*smoothstep(-.05,.35,d.y)*(1.-smoothstep(.55,.92,d.y));",
-" c+=vec3(1.,.96,.86)*box*1.25;",
-" c+=uGold*exp(-abs(d.y+.04)*13.)*.95;",
-" c+=vec3(1.,.97,.9)*pow(max(dot(d,normalize(vec3(-.5,.62,.6))),0.),55.)*2.2;",
-" return c;}",
-"void main(){",
-" vec2 uv=(gl_FragCoord.xy*2.-uR)/uR.y;",
-" vec3 ro=vec3(0.,0.,4.4),rd=normalize(vec3(uv,-2.7));",
-" float t=2.2,mn=1e3,tb=2.2,hit=0.;",
-" for(int i=0;i<60;i++){",
-"  float d=map(ro+rd*t);float a=d/t;",
-"  if(a<mn){mn=a;tb=t;}",
-"  if(d<.0015){hit=1.;tb=t;break;}",
-"  t+=d*.85;if(t>8.)break;}",
-" vec3 p=ro+rd*tb;",
-" vec2 e=vec2(.0016,-.0016);",
-" vec3 n=normalize(e.xyy*map(p+e.xyy)+e.yyx*map(p+e.yyx)+e.yxy*map(p+e.yxy)+e.xxx*map(p+e.xxx));",
-" vec3 q=xf(p);float ring=step(dR(q),dS(q));",
-" vec3 r=reflect(rd,n);",
-" float f=pow(1.-clamp(dot(n,-rd),0.,1.),3.);",
-" vec3 tint=mix(vec3(.88,.92,.97),uGold*1.25,ring);",
-" vec3 col=env(r)*tint*(.82+.7*f)+uGold*f*.22;",
-" float ao=clamp(map(p+n*.28)/.28,0.,1.);col*=mix(.5,1.,ao);",
-" col=pow(clamp(col,0.,1.),vec3(.92));",
-" float cov=hit>.5?1.:1.-smoothstep(0.,2.4/uR.y,mn);",
-" gl_FragColor=vec4(col*cov,cov);}"
-].join("\n");
-
-function sh(gl,type,src){var s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS)){return null;}return s;}
-
-function makeOrb(host){
-  var stage=document.createElement("div");stage.className="art-stage";stage.setAttribute("aria-hidden","true");
-  var orbits=[["56s","-14s","14deg",.60,12],["83s","-31s","-24deg",.66,8],["38s","-9s","58deg",.54,10]].map(function(o){
-    return '<div class="o" style="--d:'+o[0]+';--dl:'+o[1]+';--tx:'+o[2]+';--r:calc(var(--st) * '+o[3]+');--s:'+o[4]+'px"><i></i></div>';}).join("");
-  stage.innerHTML='<div class="art-glow"></div><canvas class="art-orb"></canvas><div class="art-orbits">'+orbits+'</div><div class="art-floor"></div>';
-  var cv=stage.querySelector("canvas");
-  var gl=null;try{gl=cv.getContext("webgl",{alpha:true,premultipliedAlpha:true,antialias:false,depth:false,stencil:false,powerPreference:"low-power"});}catch(_){}
-  if(!gl)return false;
-  var vs=sh(gl,gl.VERTEX_SHADER,VS),fs=sh(gl,gl.FRAGMENT_SHADER,FS);
-  if(!vs||!fs)return false;
-  var pr=gl.createProgram();gl.attachShader(pr,vs);gl.attachShader(pr,fs);gl.linkProgram(pr);
-  if(!gl.getProgramParameter(pr,gl.LINK_STATUS))return false;
-  gl.useProgram(pr);
-  var buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);
-  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
-  var loc=gl.getAttribLocation(pr,"a");gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
-  var U={};["uR","uT","uM","uS","uTop","uBot","uGold"].forEach(function(n){U[n]=gl.getUniformLocation(pr,n);});
-  gl.clearColor(0,0,0,0);
-
-  var quality=fine?1:.8,lastRes="",ema=16,slow=0,t0=performance.now(),vis=true,running=false,last=0,pal=0,dead=false,rafId=0;
-  function size(){
-    var dpr=Math.min(devicePixelRatio||1,fine?1.5:1.25)*quality;
-    var w=Math.max(2,Math.round(cv.clientWidth*dpr)),h=Math.max(2,Math.round(cv.clientHeight*dpr));
-    if(w+"x"+h!==lastRes){lastRes=w+"x"+h;cv.width=w;cv.height=h;gl.viewport(0,0,w,h);}
-  }
-  function palette(){
-    if(dark()){var DKC={blue:[[.15,.25,.45],[.012,.02,.05]],purple:[[.26,.17,.42],[.025,.012,.05]],black:[[.22,.22,.22],[0,0,0]]}[root.getAttribute("data-dark")]||[[.17,.31,.28],[.012,.035,.03]];gl.uniform3f(U.uTop,DKC[0][0],DKC[0][1],DKC[0][2]);gl.uniform3f(U.uBot,DKC[1][0],DKC[1][1],DKC[1][2]);gl.uniform3f(U.uGold,.86,.68,.36);}
-    else{gl.uniform3f(U.uTop,.95,.91,.80);gl.uniform3f(U.uBot,.05,.16,.14);gl.uniform3f(U.uGold,.74,.54,.22);}
-  }
-  function draw(now){
-    if(dead)return;
-    size();palette();
-    var tm=still?4.2:(now-t0)/1000;
-    gl.uniform2f(U.uR,cv.width,cv.height);
-    gl.uniform1f(U.uT,tm);
-    gl.uniform2f(U.uM,still?0:P.x,still?0:-P.y);
-    gl.uniform1f(U.uS,still?0:S.y*.0016+kick);
-    gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.TRIANGLES,0,3);
-    stage.classList.add("ready");
-  }
-  function loop(now){
-    rafId=0;
-    if(dead)return;
-    if(!stage.isConnected){dispose();return;}
-    if(!vis||document.hidden){running=false;return;}
-    var dt=now-last;
-    if(!fine&&dt<30){rafId=requestAnimationFrame(loop);return;}
-    last=now;
-    if(dt<250){ema+=(dt-ema)*.08;if(ema>(fine?27:48)&&quality>.55){if(++slow>40){quality=Math.max(.55,quality-.12);slow=0;}}else slow=0;}
-    draw(now);
-    rafId=requestAnimationFrame(loop);
-  }
-  function start(){if(still){draw(performance.now());return;}if(!rafId){running=true;last=performance.now();rafId=requestAnimationFrame(loop);}}
-  function dispose(){dead=true;running=false;if(rafId)cancelAnimationFrame(rafId);try{var x=gl.getExtension("WEBGL_lose_context");if(x)x.loseContext();}catch(_){}}
-
-  host.appendChild(stage);
-  host.classList.add("art-on");
-  new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis)start();},{threshold:0}).observe(stage);
-  if(window.ResizeObserver)new ResizeObserver(function(){if(still)draw(performance.now());}).observe(stage);
-  new MutationObserver(function(){if(still&&!dead)draw(performance.now());}).observe(root,{attributes:true,attributeFilter:["data-theme","data-dark"]});
-  document.addEventListener("visibilitychange",function(){if(!document.hidden&&vis)start();});
-  cv.addEventListener("webglcontextlost",function(e){e.preventDefault();dead=true;host.classList.remove("art-on");stage.remove();},false);
-  stage.addEventListener("pointerdown",function(){kick+=.9;moving=true;wake();},{passive:true});
-  start();
-  return true;
-}
-
 /* ---------- section reveals ---------- */
 var rio=null;
 function reveal(){
@@ -10219,7 +10087,7 @@ if(fine)addEventListener("pointermove",function(e){
 /* ---------- mount on every view change ---------- */
 function mount(){
   var h=document.querySelector(".welcome-hero .halo-wrap:not([data-art])");
-  if(h){h.setAttribute("data-art","1");try{makeOrb(h);}catch(_){}}
+  if(h){h.setAttribute("data-art","1");}
   refresh();reveal();
   if(!still){moving=true;wake();}
 }
