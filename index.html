@@ -843,8 +843,8 @@ body::before{background:radial-gradient(min(520px,85vmin) circle at var(--mx) va
 const FORUMS = [
   {
     id:"what-is-islam",
-    title:"What Is Islam",
-    blurb:"The sources, creed, and legal foundations that shape a practicing Muslim's understanding and daily life.",
+    title:"Islam",
+    blurb:"",
     icon:"lantern",
     numbered:false,
     subs:[
@@ -926,7 +926,12 @@ const FORUMS = [
           ["Verifying isnaad methodology","How the science of hadith transmission verifies authenticity."],
           ["Summary of why Islam has to be the truth","A summary of why the truth of Islam is the only conclusion for a rational person."]
       ]],
-      ["How to Be Muslim","The essential requirements to enter and remain within Islam, and how to grow in faith beyond the bare minimum."],
+      ["How to Be Muslim and Help for Muslims","The essential requirements to enter and remain within Islam, and how to grow in faith beyond the bare minimum.",[
+        ["Minimum to be considered Muslim",""],
+        ["Important things as a Muslim",""],
+        ["Scholar and Book recommendations",""],
+        ["Resource links",""]
+      ]],
       ["Fiqh","Islamic jurisprudence — its scope of worship and ethics, and its living tradition of rulings.",[
         ["Usool al Fiqh",""],
         ["Different acts of worship","The core acts of worship and their rulings.",[
@@ -950,7 +955,7 @@ const FORUMS = [
           ["Tawbah and Istighfar",""],
           ["Habits",""],
             ["Eid",""],
-            ["Dawah and Etiquette of Discussion",""]
+            ["Dawah",""]
         ]],
         ["Fatwas","Rulings on specific matters of daily life and practice.",[
           ["Start Here","General guides: good and bad deeds, common mistakes, and a glossary of Islamic vocabulary.",[
@@ -966,7 +971,7 @@ const FORUMS = [
             ["The Consequences of Sins and the Cure",""],
             ["Grey Areas",""],
             ["Adab and Akhlaq",""],
-            ["Games and Festivals to avoid",""]
+            ["Games, Media, Music and Festivals to avoid",""]
           ]],
           ["Quick refutes","Short answers to common objections and misused evidences.",[
             ["Refute of the people who use the hadith of the man who asked to be burnt to ashes",""],
@@ -1110,26 +1115,27 @@ const FORUMS = [
           ]]
         ]],
         ["'Ulum al-Hadith (Hadith Sciences)","",[
-          ["Mustalah (Terminology) al-Hadith wa Usul (Principles) al-Hadith (including Takhrij (Source-Tracing) wa Mukhtalif (Conflicting Reports) al-Hadith)",""],
+          ["Mustalah al-Hadith wa Usul al-Hadith, Takhrij wa Mukhtalif",""],
           ["'Ilm al-Rijal (Narrators) wa al-Jarh (Disparagement) wa al-Ta'dil (Authentication)",""],
           ["'Ilal (Hidden Defects) al-Hadith",""]
-        ]]
-      ]],
-      ["Resources","Libraries, tools and channels for studying the sources and verifying what you learn.",[
-        ["Resource links",""],
-        ["Scholar and Book recommendations",""]
+        ]],
+        ["'Ulum al-Tarikh (History)",""]
       ]]
     ]
   },
   {
     id:"science",
     title:"Science",
-    blurb:"The sciences studied in the light of Islam.",
+    blurb:"",
     icon:"compass",
     numbered:false,
     subs:[
       ["Linguistics","",[
-        ["Meanings and Language",""]
+        ["English","",[
+          ["Important definitions",""]
+        ]],
+        ["Arabic",""],
+        ["French",""]
       ]],
       ["Natural sciences","",[
         ["Physics",""],
@@ -1155,7 +1161,7 @@ const FORUMS = [
   {
     id:"refutations",
     title:"Refutations",
-    blurb:"Islamic responses to theological and philosophical objections raised by other traditions and worldviews.",
+    blurb:"",
     icon:"shield",
     numbered:false,
     subs:[
@@ -1450,7 +1456,7 @@ const CONTENT = {
 
 <h2>The correct path</h2>
 
-<p>The correct path is one: <strong>the Qur&rsquo;an and the Sunnah, understood the way of the Salaf, especially the Salaf of Ahlul Madinah and their followers, with the help of the scholars who study and adhere to their way.</strong> This is the correct Ahlus Sunnah. Anyone who claims the name while leaving this way is not upon it.</p>
+<p>The correct path is one: <strong>the Qur&rsquo;an and the Sunnah, understood the way of the Salaf, especially the Salaf of Ahlul Madinah and their followers, with the help of the scholars who study and adhere to their way.</strong> This is the correct Ahlus Sunnah. Anyone who claims the name while leaving this way is not upon it. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></p>
 
 
 
@@ -1517,7 +1523,7 @@ const CONTENT = {
 
 <p>Innovation and negligence are not rare cases. They are the normal state of the world today. The sects are many, the people who follow them are many, and the people who neglect what Allah obligated and fall into what He forbade are even more. A person must not assume that something is correct because he sees those who call themselves Muslims doing it. Everything must be checked against the Qur&rsquo;an, the Sunnah and the Salaf.</p>
 
-<p>If you find yourself in this situation, see <a href="#/forum/what-is-islam/how-to-be-muslim">How to Be Muslim</a> at the top of the How to Be Muslim page. The most common innovations and mistakes, including ones that are Kufr, are collected on <a href="#/forum/what-is-islam/fiqh/fatwas/start-here/common-mistakes">Common Mistakes</a>.</p>
+<p>If you find yourself in this situation, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/minimum-to-be-considered-muslim">How to Be Muslim and Help for Muslims</a> at the top of the Minimum to be considered Muslim tab. The most common innovations and mistakes, including ones that are Kufr, are collected on <a href="#/forum/what-is-islam/fiqh/fatwas/start-here/common-mistakes">Common Mistakes</a>.</p>
 
 <p>Allah tells Muslims that the majority are not on the truth:</p>
 <blockquote>“And if you obey most of those upon the earth, they will mislead you from the way of Allah. They follow not except assumption, and they are not but falsifying.”<cite>Surah al-An’am 6:116 (Translation)</cite></blockquote>
@@ -1583,7 +1589,7 @@ const CONTENT = {
 <h2>What is required of Muslims</h2>
 
 <ul>
-<li>Learn the creed of Ahlus Sunnah from its sources and hold to it: the Qur&rsquo;an and the Sunnah, understood the way of the Salaf, especially the Salaf of Ahlul Madinah and their followers, with the help of the scholars who study and adhere to their way.</li>
+<li>Learn the creed of Ahlus Sunnah from its sources and hold to it: the Qur&rsquo;an and the Sunnah, understood the way of the Salaf, especially the Salaf of Ahlul Madinah and their followers, with the help of the scholars who study and adhere to their way. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></li>
 <li>Recognize the sects and the innovators, and do not take religion from them.</li>
 <li>Do not accept any practice, law or culture just because it is common among those who call themselves Muslims.</li>
 <li>Reject Ahlul Bid&lsquo;ah and their innovations, as part of Al-Wala&rsquo; wal-Bara&rsquo;.</li>
@@ -3296,7 +3302,7 @@ const CONTENT = {
 <ul>
 <li><a href="#/forum/what-is-islam/aqeedah/intro-to-aqeedah">Intro to Aqeedah</a></li>
 <li><a href="#/forum/what-is-islam/aqeedah/manhaj-methodology/bidah-wa-manhaj">Bidah wa Manhaj</a></li>
-<li><a href="#/forum/what-is-islam/resources/resource-links">Resource links</a></li>
+<li><a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/resource-links">Resource links</a></li>
 </ul>
 `,
 
@@ -3627,7 +3633,7 @@ const CONTENT = {
 <p>Kufr and shirk are not only in belief. They also appear in the words people say and the images they use. Many everyday swear words and expressions carry hidden blasphemy, and some imagery comes from idolatry. See <a href="#/forum/what-is-islam/fiqh/fatwas/entertainment-speech-and-debate/profanity">Profanity</a>, and the section on words and imagery of kufr in <a href="#/forum/what-is-islam/fiqh/fatwas/start-here/common-mistakes">Common Mistakes</a>.</p>
 
 <div class="warning" role="note">
-  <p><strong>Anyone who falls into kufr after affirming Islam for themselves is an apostate</strong>, and must become Muslim again by regretting what they did, changing their ways, and taking their Shahadah again. See <a href="#/forum/what-is-islam/how-to-be-muslim">How to Be Muslim</a> <span class="link-note">(finish the current page first, then open this if you want more detail)</span>.</p>
+  <p><strong>Anyone who falls into kufr after affirming Islam for themselves is an apostate</strong>, and must become Muslim again by regretting what they did, changing their ways, and taking their Shahadah again. See <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/minimum-to-be-considered-muslim">Minimum to be considered Muslim</a> <span class="link-note">(finish the current page first, then open this if you want more detail)</span>.</p>
 </div>
 `,
 "what-is-islam/aqeedah/arkaan-pillars/pillars-of-iman": `
@@ -3659,7 +3665,7 @@ const CONTENT = {
 <p class="lede">Islam, as an outward structure of submission, is raised upon five pillars. These were defined by the Prophet (<span lang="ar">صلى الله عليه وسلم</span>) himself:</p>
 <blockquote>It is narrated on the authority of &lsquo;Abdullah son of &lsquo;Umar that the Messenger of Allah (<span lang="ar">صلى الله عليه وسلم</span>) said: &ldquo;(The superstructure of) al-Islam is raised on five (pillars): testifying that there is no god but Allah and that Muhammad is His bondsman and messenger, the establishment of prayer, payment of Zakat, pilgrimage to the House (Ka&rsquo;ba), and the fast of Ramadan.&rdquo;<cite>Sahih Muslim 16 (Translation)</cite></blockquote>
 <h2>1. Shahadah (The Testimony of Faith)</h2>
-<p>Testifying, with certainty and acceptance, that there is no true god except Allah, and that Muhammad (<span lang="ar">صلى الله عليه وسلم</span>) is His messenger. This is the gateway into Islam &mdash; without it, none of the other pillars have any meaning, since the other four are only accepted from one who has affirmed this first. To take your Shahadah (the declaration that there is no deity worthy of worship except Allah and that Muhammad <span lang="ar">صلى الله عليه وسلم</span> is His Messenger), see the <a href="#/forum/what-is-islam/how-to-be-muslim">How to Be Muslim</a> <span class="link-note">(finish the current page first, then open this if you want more detail)</span> page.</p>
+<p>Testifying, with certainty and acceptance, that there is no true god except Allah, and that Muhammad (<span lang="ar">صلى الله عليه وسلم</span>) is His messenger. This is the gateway into Islam &mdash; without it, none of the other pillars have any meaning, since the other four are only accepted from one who has affirmed this first. To take your Shahadah (the declaration that there is no deity worthy of worship except Allah and that Muhammad <span lang="ar">صلى الله عليه وسلم</span> is His Messenger), see the <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/minimum-to-be-considered-muslim">Minimum to be considered Muslim</a> <span class="link-note">(finish the current page first, then open this if you want more detail)</span> page.</p>
 <h2>2. Salah (Prayer)</h2>
 <p>The five daily prayers, established at their fixed times.</p>
 <blockquote>&ldquo;Verily, between a man and idolatry and unbelief is abandoning the prayer.&rdquo;<cite>Sahih Muslim 82 (Translation)</cite></blockquote>
@@ -3995,7 +4001,7 @@ const CONTENT = {
 <blockquote>“The Jews split into seventy-one sects, the Christians into seventy-two, and my Ummah will split into seventy-three sects. All of them are in the Fire except one.” They asked: “Who are they, O Messenger of Allah?” He said: “That which I and my Companions are upon today.”<cite>Sunan Abi Dawud 4596, Jami‘ at-Tirmidhi 2641 (Translation)</cite></blockquote>
 <p>So when the world is filled with people who call themselves Muslim and yet fall into Shirk (associating partners with Allah, such as giving worship that belongs to Him alone to someone or something else), Bid‘ah (innovation in religion: adding something to the religion that Allah did not legislate) and abandonment of the Sunnah, this is not a surprise and it is not a proof against the religion. It is what the Prophet <span lang="ar">صلى الله عليه وسلم</span> said would happen. The way out he gave is just as clear.</p>
 <blockquote>“Hold to my Sunnah and the Sunnah of the rightly guided caliphs after me. Bite onto it with your molar teeth, and beware of newly invented matters, for every newly invented matter is an innovation, and every innovation is misguidance.”<cite>Sunan Abi Dawud 4607, Jami‘ at-Tirmidhi 2676 (Translation)</cite></blockquote>
-<p>This is why this site keeps returning to the way of the Salaf. When knowledge is taken away with the death of the scholars, and new groups, schools and institutions appear, the safe path is what the Prophet <span lang="ar">صلى الله عليه وسلم</span>, his Companions and those who followed them left behind. See <a href="#/forum/what-is-islam/aqeedah/manhaj-methodology/sect">Sect</a> <span class="link-note">(finish the current page first, then open this if you want more detail)</span>, and take knowledge only from the sources listed in <a href="#/forum/what-is-islam/resources/resource-links">Resource links</a> <span class="link-note">(finish the current page first, then open this if you want more detail)</span>, with caution.</p>
+<p>This is why this site keeps returning to the way of the Salaf. When knowledge is taken away with the death of the scholars, and new groups, schools and institutions appear, the safe path is what the Prophet <span lang="ar">صلى الله عليه وسلم</span>, his Companions and those who followed them left behind. See <a href="#/forum/what-is-islam/aqeedah/manhaj-methodology/sect">Sect</a> <span class="link-note">(finish the current page first, then open this if you want more detail)</span>, and take knowledge only from the sources listed in <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/resource-links">Resource links</a> <span class="link-note">(finish the current page first, then open this if you want more detail)</span>, with caution.</p>
 <h2>The group that remains upon the truth</h2>
 <p>The Prophet <span lang="ar">صلى الله عليه وسلم</span> also gave glad tidings. Even when Islam becomes strange and the truth is held by very few, it never disappears.</p>
 <blockquote>It has been narrated on the authority of Jabir b. ‘Abdullah who said: I heard the Messenger of Allah (<span lang="ar">صلى الله عليه وسلم</span>) say: “A group of people from my Umma will continue to fight in defence of truth and remain triumphant until the Day of Judgment.”<cite>Sahih Muslim 156 (Translation)</cite></blockquote>
@@ -4318,7 +4324,7 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 
 <p>If the revelation is the Qur&rsquo;an and the Sunnah, and the way to understand it is the way of the Salaf, then what is the role of a scholar? A scholar is a learned teacher. His job is to <strong>teach Muslims the revelation and the way of the Salaf</strong>: to explain the verses and hadith, to tell Muslims what the Companions and their students said about them, to clear up what is difficult, and to warn Muslims against what contradicts them. He is a carrier and teacher of knowledge, not a second lawgiver.</p>
 
-<p>Allah commands the one who does not know to ask those who do:</p>
+<p>Allah commands the one who does not know to ask those who do: <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></p>
 
 <blockquote>&ldquo;So ask the people of knowledge if you do not know.&rdquo;<cite>Quran 16:43 (Translation)</cite></blockquote>
 
@@ -4329,9 +4335,9 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 <p>This tells Muslims how to treat scholars:</p>
 
 <ul>
-<li><strong>Muslims take knowledge from them, Muslims do not worship them.</strong> A scholar is followed in what he conveys from the Qur&rsquo;an, the Sunnah and the Salaf. His own opinion has no authority against them. Allah condemned those who made their rabbis and monks lords besides Him (Quran 9:31, Translation), and it was by obeying them in making things halal (permitted) and haram (forbidden) that they did so.</li>
+<li><strong>Muslims take knowledge from them, Muslims do not worship them.</strong> A scholar is followed in what he conveys from the Qur&rsquo;an, the Sunnah and the Salaf. His own opinion has no authority against them. Allah condemned those who made their rabbis and monks lords besides Him (Quran 9:31, Translation), and it was by obeying them in making things halal (permitted) and haram (forbidden) that they did so. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></li>
 <li><strong>A scholar&rsquo;s statement is accepted when it agrees with the evidence and the way of the Salaf, and left when it contradicts them.</strong> Scholars have likewise said that their own opinions should be measured against revelation. Malik told people to measure his opinions against the Book and the Sunnah and to leave whatever contradicted them.</li>
-<li><strong>Muslims must choose their teachers carefully.</strong> Not everyone who is called a scholar teaches the way of the Salaf. Knowledge is part of religion, so Muslims look at whom Muslims take it from, and Muslims stay away from those who give verdicts without knowledge, because the Prophet <span lang="ar">صلى الله عليه وسلم</span> warned that when the real scholars are gone, people will take ignorant leaders who answer without knowledge, go astray, and lead others astray (<em>Sahih al-Bukhari</em>, 100, Translation).</li>
+<li><strong>Muslims must choose their teachers carefully.</strong> Not everyone who is called a scholar teaches the way of the Salaf. Knowledge is part of religion, so Muslims look at whom Muslims take it from, and Muslims stay away from those who give verdicts without knowledge, because the Prophet <span lang="ar">صلى الله عليه وسلم</span> warned that when the real scholars are gone, people will take ignorant leaders who answer without knowledge, go astray, and lead others astray (<em>Sahih al-Bukhari</em>, 100, Translation). <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></li>
 </ul>
 
 <h3>Especially the Salaf of Ahlul Madinah</h3>
@@ -4339,8 +4345,8 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 <p>Following the Salaf means following them as they were, and the Salaf of <strong>Ahlul Madinah</strong> are at the centre of that. Madinah is where the Messenger <span lang="ar">صلى الله عليه وسلم</span> spent the last ten years of his life, where the Sunnah was established and practiced in the open, and where the first Rightly-Guided Caliphs ruled. So when Muslims say they follow the way of the Salaf, they mean above all what the people of Madinah held and practiced in the first generations.</p>
 
 `,
-"what-is-islam/how-to-be-muslim": `
-<p class="lede">The essential requirements to enter and remain within Islam, and how to grow in faith beyond the bare minimum.</p>
+"what-is-islam/how-to-be-muslim-and-help-for-muslims/minimum-to-be-considered-muslim": `
+<p class="lede">The essential requirements to enter and remain within Islam.</p>
 
 <div class="warning" role="note">
   <div class="warning-title">Study, Act, and Stay Silent</div>
@@ -4368,7 +4374,7 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 </a>
 
 <h2 id="take-your-shahada">Take Your Shahada (Testimony of Faith)</h2>
-<p>The Shahada is the testimony that none has the right to be worshipped but Allah, and that Muhammad is the Messenger of Allah.</p>
+<p>The Shahada is the testimony that none has the right to be worshipped but Allah, and that Muhammad is the Messenger of Allah. It must be taken once you have the correct understanding of Aqeedah and intend to renounce your past kufr (by regretting it and intending not to return to disbelief).</p>
 <p>You can look up how to pronounce it on google or websites, be careful doing so though of course, try to find a reliable website that offers audio, or ask me how to pronounce it. I do not support YouTube and such apps.</p>
 
 <blockquote>&ldquo;So know, [O Muhammad], that there is no deity except Allah&hellip;&rdquo;<cite>Quran 47:19 (Translation)</cite></blockquote>
@@ -4382,7 +4388,7 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 
 <p>After you take or renew your Shahada, make <strong>ghusl</strong> (the full ritual bath). When Qays ibn &lsquo;Asim (may Allah be pleased with him) accepted Islam, the Prophet <span lang="ar">صلى الله عليه وسلم</span> commanded him to wash with water and lote-leaf (<em>Sunan Abi Dawud</em>, 355; <em>Sunan at-Tirmidhi</em>, 605; <em>Sunan an-Nasa&rsquo;i</em>, 188 &mdash; graded Sahih, meaning authentic, Translation).</p>
 
-<p>The scholars differ on whether ghusl after entering Islam is obligatory or recommended, and the safe course is to do it. It is especially important if you lost faith, fell into a nullifier of Islam, have not been praying, or fear that your Islam is not intact and you are renewing it. For how to do it, see the page on Ghusl:</p>
+<p>For how to do it, see the page on Ghusl:</p>
 
 <a class="cta-link" href="#/forum/what-is-islam/fiqh/different-acts-of-worship/purification/ghusl">
   Go to Ghusl
@@ -4398,18 +4404,74 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 </a>
 
 <h3>If You Are an Apostate Returning to Islam</h3>
-<p>If you left Islam (an apostate, <em>murtad</em>) and want to return, you need to <strong>regret</strong> your disbelief and <strong>renounce</strong> it. Then start from the top: take the Shahada as explained above, make Ghusl, and read this tab from top to bottom. Allah accepts the repentance of the one who returns.</p>
+<p>If you left Islam (an apostate, <em>murtad</em>) who left intentionally or not, and want to return, you need to <strong>regret</strong> your disbelief, <strong>give up</strong> whatever disbelief you had, and <strong>intend not to do so again</strong>. Then start from the top: take the Shahada as explained above, make Ghusl, and read this tab from top to bottom. Allah accepts the repentance of the one who returns.</p>
 
 <blockquote>&ldquo;Say, &lsquo;O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allah. Indeed, Allah forgives all sins. Indeed, it is He who is the Forgiving, the Merciful.&rsquo;&rdquo;<cite>Quran 39:53 (Translation)</cite></blockquote>
 
-<h3>If You Have Accidentally Left Islam</h3>
-<p>It is simple: all you have to do is regret what you did, repeat the process of entering Islam again as listed above, and repent. Allah is Most Merciful, Most Forgiving.</p>
+<h2>My Personal Recommendation</h2>
+<p class="lede">This is the order I recommend for learning and practicing Islam, for new Muslims and for Muslims who are struggling. It is a path, and each step prepares you for the next.</p>
 
-<blockquote>&ldquo;Allah does not burden a soul beyond that which it can bear. All good will be for its own benefit, and all evil will be to its own loss. &lsquo;Our Lord! Do not punish us if we forget or make a mistake. Our Lord! Do not place a burden on us like the one you placed on those before us. Our Lord! Do not burden us with what we cannot bear. Pardon us, forgive us, and have mercy on us. You are our only Guardian. So grant us victory over the disbelieving people.&rsquo;&rdquo;<cite>Surah Al-Baqarah, 2:286 (Translation)</cite></blockquote>
+<h3>Part 1: The minimum to being Muslim</h3>
+
+<p>Do these in order. Together, they are the minimum, and they are what you should focus on first. This is for non-Muslims or apostates wanting to come to Islam:</p>
+
+<ol>
+<li><strong>The definition of Islam, Aqeedah and why Islam is the truth.</strong>
+<p><em>Finish reading the current page first. Only click below if you want more detail.</em></p>
+<a class="cta-link" href="#/forum/what-is-islam/introduction-to-the-religion">
+  Go to Introduction to the Religion
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+</a>
+<a class="cta-link" href="#/forum/what-is-islam/why-islam-is-true">
+  Go to Why Islam Is True
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+</a>
+<a class="cta-link" href="#/forum/what-is-islam/aqeedah">
+  Go to Aqeedah
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+</a>
+</li>
+<li><strong>Clear your doubts (Shubha) if you have any, with the refutations tab,</strong> if they prevent you from joining Islam.
+<p><em>Finish reading the current page first. Only click below if you want more detail.</em></p>
+<a class="cta-link" href="#/forum/refutations">
+  Go to Refutations
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+</a>
+</li>
+<li><strong>After you intend to renounce your past kufr, take your Shahada and make Ghusl.</strong></li>
+<li><strong>Avoid every nullifier of Islam.</strong> Right from the beginning, keep the prayer and stay away from everything that breaks your Islam. This is how you remain Muslim. What is very important is learning the different acts of worship in islam, especially the pillars of islam, which if you do not do (unless you have a valid excuse, what counts as a valid excuse is outlined in the various tabs), then you exit islam, and you fall into apostasy. (If you ever do fall into apostasy, as i said, you may return, read what i said above about this)
+<p><em>Finish reading the current page first. Only click below if you want more detail.</em></p>
+<a class="cta-link" href="#/forum/what-is-islam/aqeedah/al-asm-wa-l-ahkm-names-and-rulings/nawaqidul-islam">
+  Go to the Nullifiers of Islam
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+</a>
+<p><em>Finish reading the current page first. Only click below if you want more detail.</em></p>
+<a class="cta-link" href="#/forum/what-is-islam/fiqh/different-acts-of-worship">
+  Go to the Different Acts of Worship
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+</a>
+</li>
+</ol>
+
+<p><strong>That is the minimum to being Muslim. Focus on that for now.</strong> Do not let anything else distract you or overwhelm you until these seven are solid.</p>
 
 <hr class="rule">
 
-<p>Knowing what Islam is and believing in it with the proper Aqeedah, then taking your Shahada and avoiding the nullifiers of Islam, is the bare minimum to being a Muslim. But there are other things you should do that are very important, which I outline below this section.</p>
+<p>Knowing what Islam is and believing in it with the proper Aqeedah, then taking your Shahada and avoiding the nullifiers of Islam, is the bare minimum to being a Muslim. But there are other things you should do that are very important, which I outline on the next tab, Important things as a Muslim.</p>
+
+<a class="cta-link" href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/important-things-as-a-muslim">
+  Go to Important things as a Muslim
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+</a>
+`,
+
+"what-is-islam/how-to-be-muslim-and-help-for-muslims/important-things-as-a-muslim": `
+<p class="lede">How to grow in faith beyond the bare minimum.</p>
+
+<div class="warning" role="alert">
+  <div class="warning-title">Important: who to learn from</div>
+  <p><strong>If you do not know which scholars to take from, please visit <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a> before you start studying.</strong> <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></p>
+</div>
 
 <h2>Avoid Sins As Much As You Can</h2>
 <h3>Avoiding Major Sins Expiates Minor Ones</h3>
@@ -4427,7 +4489,7 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 <h2>Ask Allah for Mercy, Forgiveness, and Make Du&rsquo;a</h2>
 <blockquote>&ldquo;Say, &lsquo;O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allah. Indeed, Allah forgives all sins. Indeed, it is He who is the Forgiving, the Merciful.&rsquo;&rdquo;<cite>Quran 39:53 (Translation)</cite></blockquote>
 
-<p>Allah can even forgive shirk (associating partners with Allah, such as giving worship that belongs to Him alone to someone or something else) if you repent. All you have to do is regret it and return to Islam, then seek repentance.</p>
+<p>Allah can even forgive shirk (associating partners with Allah, such as giving worship that belongs to Him alone to someone or something else) if you repent (although, you have to regret it, stop it, correct yourself and retake your shahada completely). All you have to do is regret it and return to Islam, then seek repentance.</p>
 
 <p>The Prophet <span lang="ar">صلى الله عليه وسلم</span> said:</p>
 <blockquote>&ldquo;Du&rsquo;a (supplication) is worship itself.&rdquo;<cite>Sunan Abi Dawud, 1479 (Translation)</cite></blockquote>
@@ -4448,7 +4510,7 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 
 <p><strong>Study the Hadith:</strong> The Quran commands Muslims to obey the Prophet Muhammad <span lang="ar">صلى الله عليه وسلم</span>. His Sunnah (traditions, actions, and sayings) is preserved in Hadith collections (such as Sahih al-Bukhari and Sahih Muslim). The Hadith acts as the practical explanation of the Quran &mdash; for example, the Quran commands prayer, but the Hadith details exactly how to pray.</p>
 
-<p>Just as with the Quran, reading Hadith in isolation without scholarly explanation can lead to misunderstanding. You should study the Sharh (commentary) of the hadith collections &mdash; and you should study the sayings of the Salaf (the first generations of Muslims: the Companions and the two generations after them) and Authentic Scholars, which will be covered in depth in the &ldquo;What Is Islam&rdquo; forum.</p>
+<p>Just as with the Quran, reading Hadith in isolation without scholarly explanation can lead to misunderstanding. You should study the Sharh (commentary) of the hadith collections &mdash; and you should study the sayings of the Salaf (the first generations of Muslims: the Companions and the two generations after them) and Authentic Scholars, which will be covered in depth in the &ldquo;What Is Islam&rdquo; forum. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></p>
 
 <h3>The Benefit and Virtue of Seeking Knowledge</h3>
 
@@ -4526,7 +4588,7 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 
 <p>If you want to learn Arabic, I recommend either that you:</p>
 <ul>
-  <li><strong>Get an Ustadh (teacher):</strong> Having a qualified teacher provides real-time correction, accountability, and proper pronunciation, which is critical for Quranic recitation.</li>
+  <li><strong>Get an Ustadh (teacher):</strong> Having a qualified teacher provides real-time correction, accountability, and proper pronunciation, which is critical for Quranic recitation. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></li>
   <li><strong>Learn yourself:</strong> If a teacher is not accessible, you can successfully build a foundation on your own with discipline and the right resources.</li>
 </ul>
 
@@ -4589,64 +4651,16 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 
 <p>So struggling with recitation is not a reason to stop. Keep reading and keep learning, and you are rewarded twice: once for the recitation and once for the difficulty.</p>
 
-<h2>My Personal Recommendation</h2>
-<p class="lede">This is the order I recommend for learning and practicing Islam, for new Muslims and for Muslims who are struggling. It is a path, and each step prepares you for the next.</p>
-
-<h3>Part 1: The minimum to being Muslim</h3>
-
-<p>Do these in order. Together, they are the minimum, and they are what you should focus on first.</p>
-
-<ol>
-<li><strong>The definition of Islam, Aqeedah and why Islam is the truth.</strong>
-<p><em>Finish reading the current page first. Only click below if you want more detail.</em></p>
-<a class="cta-link" href="#/forum/what-is-islam/introduction-to-the-religion">
-  Go to Introduction to the Religion
-  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
-</a>
-<a class="cta-link" href="#/forum/what-is-islam/why-islam-is-true">
-  Go to Why Islam Is True
-  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
-</a>
-<a class="cta-link" href="#/forum/what-is-islam/aqeedah">
-  Go to Aqeedah
-  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
-</a>
-</li>
-<li><strong>Clear your doubts (Shubha) if you have any, with the refutations tab,</strong> if they prevent you from joining Islam.
-<p><em>Finish reading the current page first. Only click below if you want more detail.</em></p>
-<a class="cta-link" href="#/forum/refutations">
-  Go to Refutations
-  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
-</a>
-</li>
-<li><strong>Take your Shahada and make Ghusl.</strong></li>
-<li><strong>Avoid every nullifier of Islam, learn the important acts of worship, and especially do not abandon the prayer.</strong> Right from the beginning, keep the prayer and stay away from everything that breaks your Islam. This is how you remain Muslim.
-<p><em>Finish reading the current page first. Only click below if you want more detail.</em></p>
-<a class="cta-link" href="#/forum/what-is-islam/aqeedah/al-asm-wa-l-ahkm-names-and-rulings/nawaqidul-islam">
-  Go to the Nullifiers of Islam
-  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
-</a>
-<p><em>Finish reading the current page first. Only click below if you want more detail.</em></p>
-<a class="cta-link" href="#/forum/what-is-islam/fiqh/different-acts-of-worship">
-  Go to the Different Acts of Worship
-  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
-</a>
-</li>
-</ol>
-
-<p><strong>That is the minimum to being Muslim. Focus on that for now.</strong> Do not let anything else distract you or overwhelm you until these seven are solid.</p>
-
-<hr class="rule">
+<h2>My Personal Recommendation, continued</h2>
+<p>Part 1 of this path, the minimum to being Muslim, is on the <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/minimum-to-be-considered-muslim">Minimum to be considered Muslim</a> tab. Parts 2 and 3 are below.</p>
 
 <h3>Part 2: Once you have nailed the minimum</h3>
-
-<p>Now you can build on it. Start learning Arabic first, because it opens every source directly, and act on everything you learn right away, as soon as you learn it. Study in this order, because each stage helps you understand the next:</p>
 
 <ol>
 <li><strong>Learn Arabic.</strong> Begin right now and keep going alongside everything below. It opens the Qur&rsquo;an, the Sunnah and the books of the scholars directly, and protects you from relying only on translations.
 <em>(See &ldquo;Learn Arabic&rdquo; above.)</em>
 </li>
-<li><strong>Study the Qur&rsquo;an with Tafsir.</strong> Read it alongside the commentary of the scholars, not alone, so you understand it as it was meant.</li>
+<li><strong>Study the Qur&rsquo;an with Tafsir.</strong> Read it alongside the commentary of the scholars, not alone, so you understand it as it was meant. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></li>
 <li><strong>Study the Hadith books with Sharh.</strong> The Sunnah explains the Qur&rsquo;an. Read it with the explanation of the scholars so that you are not left to guess its meaning.</li>
 <li><strong>Study the basics of Usool al-Fiqh.</strong> This teaches you how rulings are derived from the sources, before you study the rulings themselves.
 <a class="cta-link" href="#/forum/what-is-islam/fiqh/usool-al-fiqh">
@@ -4698,8 +4712,8 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 
 <p>This is also the order I recommend for teaching Islam to others if you give dawah:</p>
 
-<a class="cta-link" href="#/forum/what-is-islam/fiqh/different-acts-of-worship/dawah-and-etiquette-of-discussion">
-  Go to Dawah and Etiquette of Discussion
+<a class="cta-link" href="#/forum/what-is-islam/fiqh/different-acts-of-worship/dawah">
+  Go to Dawah
   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
 </a>
 `,
@@ -4709,13 +4723,13 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 
 <div class="warning" role="note">
   <div class="warning-title">Important</div>
-  <p>The fatwas on this site are not a replacement for studying. Use the <a href="#/forum/what-is-islam/resources/resource-links">Resource links</a> tab to study these topics from the sources, and to verify what you read here yourself.</p>
-  <p>For who to study from and which books to start with, see <a href="#/forum/what-is-islam/resources/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</p>
+  <p>The fatwas on this site are not a replacement for studying. Use the <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/resource-links">Resource links</a> tab to study these topics from the sources, and to verify what you read here yourself.</p>
+  <p>For who to study from and which books to start with, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</p>
   <p>Finish reading this page first, then open them.</p>
 </div>
 `,
 
-"what-is-islam/resources/resource-links": `
+"what-is-islam/how-to-be-muslim-and-help-for-muslims/resource-links": `
 <p class="lede">Useful sources of information for studying Islam from its primary texts.</p>
 
 <div class="warning" role="note">
@@ -4732,7 +4746,7 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 
 <div class="warning" role="note">
   <div class="warning-title">A note of caution</div>
-  <p>Do not take knowledge from any of these sites blindly. They are linked because they are huge libraries containing a lot of good knowledge, but use discernment and verify what you read against reliable sources. Most of them are also better to use once you know Arabic, so see the <a href="#/forum/what-is-islam/how-to-be-muslim">How to Be Muslim</a> page, which has a part on learning Arabic (finish the current page first, then open this if you want more detail).</p>
+  <p>Do not take knowledge from any of these sites blindly. They are linked because they are huge libraries containing a lot of good knowledge, but use discernment and verify what you read against reliable sources. Most of them are also better to use once you know Arabic, so see the <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/important-things-as-a-muslim">Important things as a Muslim</a> tab, which has a part on learning Arabic (finish the current page first, then open this if you want more detail).</p>
 </div>
 
 <div class="warning" role="note">
@@ -4778,15 +4792,15 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 
 `,
 
-"what-is-islam/fiqh/different-acts-of-worship/dawah-and-etiquette-of-discussion": `
+"what-is-islam/fiqh/different-acts-of-worship/dawah": `
 <p class="lede">Dawah is the calling of people to Islam; it is among the greatest acts of worship!</p>
 
 <blockquote>&ldquo;And whose words are better than someone who calls ˹others˺ to Allah, does good, and says, &ldquo;I am truly one of those who submit.&rdquo;?&rdquo;<cite>Surah 41:33 (Translation)</cite></blockquote>
 
 <p>For the order I recommend when teaching Islam to someone, see:</p>
 
-<a class="cta-link" href="#/forum/what-is-islam/how-to-be-muslim">
-  How to Be Muslim (see My Personal Recommendation)
+<a class="cta-link" href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/minimum-to-be-considered-muslim">
+  How to Be Muslim and Help for Muslims (see My Personal Recommendation)
   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
 </a>
 
@@ -5010,7 +5024,7 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 
 <h2>Allah accepts tawbah</h2>
 
-<p>No sin is too big to repent from, and Allah accepts repentance until the end. This includes shirk: when a person repents and returns to Tawhid (the oneness of Allah: affirming that He alone is Lord and Creator and the only one worthy of worship), it is forgiven.</p>
+<p>No sin is too big to repent from, and Allah accepts repentance until the end. This includes shirk: when a person repents and returns to Tawhid (the oneness of Allah: affirming that He alone is Lord and Creator and the only one worthy of worship), it is forgiven. Although with major kufr and shirk, one is expelled from Islam, so the Shahada must be taken again after regretting and intending to give up your kufr.</p>
 
 <blockquote>&ldquo;Say, &lsquo;O My servants who have transgressed against themselves, do not despair of the mercy of Allah. Indeed, Allah forgives all sins. Indeed, it is He who is the Forgiving, the Merciful.&rsquo;&rdquo;<cite>Qur&rsquo;an 39:53 (Translation)</cite></blockquote>
 
@@ -5034,8 +5048,8 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 <p>So <strong>never delay and never despair</strong>. Repent now, and keep making istighfar for the rest of your life.</p>
 
 <p>See also:</p>
-<a class="cta-link" href="#/forum/what-is-islam/how-to-be-muslim">
-  How to Be Muslim (Ask Allah for Mercy, Forgiveness, and Make Du&rsquo;a)
+<a class="cta-link" href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/important-things-as-a-muslim">
+  How to Be Muslim and Help for Muslims (Ask Allah for Mercy, Forgiveness, and Make Du&rsquo;a)
   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
 </a>
 `,
@@ -5298,16 +5312,13 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 <blockquote>&ldquo;...And whoever kills a believer by mistake, then (he must) free a believing slave and pay blood money to the family of the deceased... And whoever does not find (a slave), then (he must) fast two months consecutively, as a means of repentance from Allah.&rdquo;<cite>Qur&rsquo;an 4:92 (Translation)</cite></blockquote>
 <p>The same fast applies in the other cases of killing mentioned in the verse, such as a believer who was among people at war with the Muslims, and a person under a treaty with the Muslims.</p>
 
-<h3>Deliberate murder</h3>
-<p>Deliberate murder is among the gravest of major sins. Allah says: &ldquo;And whoever kills a believer intentionally, his punishment is Hell, to remain in it forever, and Allah will be angry with him and curse him&rdquo; (Qur&rsquo;an 4:93, Translation). The punishment in this world is qisas (retaliation) or the blood money if the family accepts it, and it is for the ruler and the judge to carry out, not for individuals.</p>
-
 <h3>Breaking an oath <span class="tag fard">Fard</span></h3>
 <p>If you swear by Allah that you will do something, or will not do it, and then break your oath, you must make kaffarah. The options in order are: feed ten poor people, or clothe them, or free a slave. If you cannot afford any of these, you fast <strong>three days</strong>. The scholars differ on whether the three days must be in a row, and doing them in a row is the safer way.</p>
 <blockquote>&ldquo;Allah does not impose blame upon you for what is unintentional in your oaths, but He imposes blame upon you for the oaths you intended. So its expiation is the feeding of ten needy people... or clothing them or the freeing of a slave. But whoever cannot find (the means), then a fast of three days. That is the expiation for your oaths when you have sworn.&rdquo;<cite>Qur&rsquo;an 5:89 (Translation)</cite></blockquote>
 <p>The same kaffarah applies to a vow (nadhr) that you made and did not fulfil without a valid excuse, if the vow was not for something sinful. A vow to fast must itself be fulfilled by fasting, because &ldquo;whoever vows to obey Allah, let him obey Him.&rdquo; (Sahih al-Bukhari 6696, Translation)</p>
 
 <h3>Swearing an oath on a lie</h3>
-<p>Swearing by Allah on something you know is false is a major sin. The Prophet <span lang="ar">صلى الله عليه وسلم</span> said: &ldquo;Whoever swears an oath in order to take the property of a Muslim unjustly, he will meet Allah while He is angry with him.&rdquo; (Sahih al-Bukhari 2416, Sahih Muslim 138, Translation) The Maliki, Hanafi and Hanbali schools say that the kaffarah of oaths (including the three-day fast) is <strong>not</strong> for this case, because the sin is too great to be wiped out by a kaffarah. What is required is sincere repentance, returning anything you took by the lie, and asking forgiveness from anyone you wronged. The Shafi&rsquo;i school says that a kaffarah is also required. If you are unsure, doing the kaffarah in addition to repenting is safe, since it is a good deed. Ask a qualified scholar about your particular situation.</p>
+<p>Swearing by Allah on something you know is false is a major sin. The Prophet <span lang="ar">صلى الله عليه وسلم</span> said: &ldquo;Whoever swears an oath in order to take the property of a Muslim unjustly, he will meet Allah while He is angry with him.&rdquo; (Sahih al-Bukhari 2416, Sahih Muslim 138, Translation) The Maliki, Hanafi and Hanbali schools say that the kaffarah of oaths (including the three-day fast) is <strong>not</strong> for this case, because the sin is too great to be wiped out by a kaffarah. What is required is sincere repentance, returning anything you took by the lie, and asking forgiveness from anyone you wronged. The Shafi&rsquo;i school says that a kaffarah is also required. If you are unsure, doing the kaffarah in addition to repenting is safe, since it is a good deed. Ask a qualified scholar about your particular situation. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></p>
 
 <h3>Zihar <span class="tag fard">Fard</span></h3>
 <p>Zihar is when a man says to his wife &ldquo;you are to me like my mother&rsquo;s back&rdquo; to forbid her to himself. It is a serious sin, and she stays forbidden to him until he makes kaffarah: free a slave, and if he cannot, fast <strong>two months in a row</strong> before he touches her, and if he cannot, feed sixty poor people.</p>
@@ -5337,13 +5348,11 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 <li><strong>Killing game while in ihram:</strong> a similar animal as a sacrifice, or feeding the poor, or the equivalent in fasting days (Qur&rsquo;an 5:95, Translation).</li>
 <li><strong>Someone doing Hajj at-Tamattu&rsquo; who cannot afford the sacrifice:</strong> fasts three days during Hajj and seven when he returns home (Qur&rsquo;an 2:196, Translation).</li>
 </ul>
-<p>The details of these belong to the Hajj and Umrah (the lesser pilgrimage to Makkah) tabs, which are still being added.</p>
 
 <h3>Rules for all of these</h3>
 <ul>
 <li>Kaffarah fasts are <span class="tag fard">Fard</span> once the cause has happened, not Sunnah.</li>
 <li>You may only turn to the fast when you truly cannot do the first option, because the order given in the verses and the hadith must be followed.</li>
-<li>Where the fast is two months in a row, if you break it without a valid excuse you start again from the beginning. For what counts as a valid excuse (such as illness, or menstruation for a woman), ask a qualified scholar.</li>
 <li>You need the intention (niyyah) for the kaffarah fast from before Fajr each day, as in other obligatory fasts.</li>
 </ul>
 
@@ -5353,7 +5362,7 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 <p class="lede">Seeking knowledge ('ilm) is not separate from worship. It is one of the ways a Muslim worships Allah: by learning what He revealed, understanding what He commanded, and acting upon it sincerely.</p>
 
 <h2>What does Ilm mean?</h2>
-<p><strong>'Ilm</strong> is the Arabic word for knowledge. In this context, it means beneficial, authentic knowledge of the religion: knowledge taken from the Qur’an and the authentic Sunnah, understood according to the way of the earliest generations of Muslims and explained by reliable scholars. It includes knowing what Allah has made obligatory and forbidden, understanding the foundations of belief, and learning how to worship Allah correctly.</p>
+<p><strong>'Ilm</strong> is the Arabic word for knowledge. In this context, it means beneficial, authentic knowledge of the religion: knowledge taken from the Qur’an and the authentic Sunnah, understood according to the way of the earliest generations of Muslims and explained by reliable scholars. It includes knowing what Allah has made obligatory and forbidden, understanding the foundations of belief, and learning how to worship Allah correctly. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></p>
 <p>Knowledge is not simply collecting information, winning arguments, or memorising words. Its purpose is to guide a person to the truth, increase obedience to Allah, correct their worship and character, and help them distinguish what is authentic from what is false.</p>
 
 <h2>Why seeking knowledge is so important</h2>
@@ -5389,18 +5398,18 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 <p>A Hafiz (someone who has memorised the Qur’an) should therefore honour that blessing by revising it, reciting it correctly, understanding its meanings and living by it. Memorisation is a great achievement, but the aim is to become a true companion of the Qur’an, not merely to have it stored in memory.</p>
 
 <h2>Learning the Sunnah and Hadith</h2>
-<p>The Qur’an commands us to obey the Messenger of Allah صلى الله عليه وسلم. We therefore learn his Sunnah: his sayings, actions, approvals and guidance. The Hadith preserve this teaching and explain how the Qur’an is put into practice. Learn the authentic Hadith, their meanings and the explanations of reliable scholars. Do not take a narration, quote it without checking it, or try to derive rulings without the necessary knowledge.</p>
+<p>The Qur’an commands us to obey the Messenger of Allah صلى الله عليه وسلم. We therefore learn his Sunnah: his sayings, actions, approvals and guidance. The Hadith preserve this teaching and explain how the Qur’an is put into practice. Learn the authentic Hadith, their meanings and the explanations of reliable scholars. Do not take a narration, quote it without checking it, or try to derive rulings without the necessary knowledge. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></p>
 <p>Studying the Sunnah teaches you how the Prophet صلى الله عليه وسلم prayed, fasted, made Hajj, remembered Allah, treated people and lived. Loving the Messenger includes learning his guidance and following it.</p>
 
 <h2>Reading beneficial books</h2>
-<p>Read books that are grounded in the Qur’an and authentic Sunnah and written or explained by recognised people of knowledge. Build your learning gradually:</p>
+<p>Read books that are grounded in the Qur’an and authentic Sunnah and written or explained by recognised people of knowledge. Build your learning gradually: <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></p>
 <ul>
 <li><strong>The Qur’an and Tafsir:</strong> read regularly, learn correct recitation, study reliable explanations and memorise consistently.</li>
 <li><strong>Hadith and the Sunnah:</strong> study authentic narrations with their explanations, context and practical lessons.</li>
-<li><strong>Aqeedah:</strong> learn the foundations of correct belief from reliable scholarly works.</li>
+<li><strong>Aqeedah:</strong> learn the foundations of correct belief from reliable scholarly works. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></li>
 <li><strong>Fiqh:</strong> learn the rulings you need for purification, prayer, fasting, zakat, Hajj and everyday conduct.</li>
 <li><strong>Arabic:</strong> work towards understanding the language of the Qur’an and the classical Islamic texts.</li>
-<li><strong>Books of the scholars:</strong> read with guidance, taking care to understand the author, evidence and context rather than relying on isolated quotations.</li>
+<li><strong>Books of the scholars:</strong> read with guidance, taking care to understand the author, evidence and context rather than relying on isolated quotations. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></li>
 </ul>
 <p></p>
 
@@ -5414,7 +5423,7 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 <li>Learn what you need to fulfil your obligations and worship Allah correctly.</li>
 <li>Learn, recite, understand, memorise and act upon the Qur’an.</li>
 <li>Learn the Sunnah and authentic Hadith with scholarly explanation.</li>
-<li>Read beneficial books and study under reliable teachers.</li>
+<li>Read beneficial books and study under reliable teachers. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></li>
 <li>Seeking knowledge is a path to Paradise, a means of being raised in rank, and a source of tranquillity, mercy and the angels’ presence.</li>
 <li>Let your knowledge show in your worship, manners and actions.</li>
 </ul>
@@ -5639,7 +5648,7 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 <dt><strong>Tawbah</strong></dt><dd>Repentance: turning back to Allah from sin with regret, stopping the sin, and resolving not to return to it; rights owed to people must also be addressed.</dd>
 <dt><strong>Takbir</strong></dt><dd>Saying “Allahu akbar.”</dd>
 <dt><strong>Raka'ah</strong></dt><dd>One unit of formal prayer, containing standing, recitation, bowing, and prostrations in the prescribed order.</dd>
-<dt><strong>Fard / Wajib</strong></dt><dd>An obligatory act. The precise distinction between these terms differs between legal schools; beginners should follow the usage of the school or scholar they are studying.</dd>
+<dt><strong>Fard / Wajib</strong></dt><dd>An obligatory act. The precise distinction between these terms differs between legal schools; beginners should follow the usage of the school or scholar they are studying. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></dd>
 <dt><strong>Sunnah (recommended act)</strong></dt><dd>An act rewarded when done and generally not sinful merely for being left, though some acts described as Sunnah have specific legal detail.</dd>
 <dt><strong>Mustahabb / Mandub</strong></dt><dd>Recommended: an act that is rewarded when done but not normally punished simply for being omitted.</dd>
 <dt><strong>Mubah</strong></dt><dd>Permissible or morally neutral in itself, neither commanded nor prohibited in its basic ruling.</dd>
@@ -5927,8 +5936,8 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 <h3>Give dawah to others</h3>
 <p>Dawah is a communal obligation (fard kifayah) <span class="tag fard">Fard</span>, and every Muslim should do their part according to what they know <span class="tag">Sunnah</span>. Enjoining good and forbidding evil is obligatory according to your ability. (Sahih Muslim 49, Translation)</p>
 <blockquote>&ldquo;Invite to the way of your Lord with wisdom and good instruction, and argue with them in a way that is best.&rdquo;<cite>Qur&rsquo;an 16:125 (Translation)</cite></blockquote>
-<blockquote>&ldquo;Whoever calls to guidance will have a reward like the rewards of those who follow him, without that diminishing their rewards in the slightest.&rdquo;<cite>Sahih Muslim 2674 (Translation)</cite></blockquote><a class="cta-link" href="#/forum/what-is-islam/fiqh/different-acts-of-worship/dawah-and-etiquette-of-discussion">
-  Go to Dawah and Etiquette of Discussion
+<blockquote>&ldquo;Whoever calls to guidance will have a reward like the rewards of those who follow him, without that diminishing their rewards in the slightest.&rdquo;<cite>Sahih Muslim 2674 (Translation)</cite></blockquote><a class="cta-link" href="#/forum/what-is-islam/fiqh/different-acts-of-worship/dawah">
+  Go to Dawah
   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
 </a>
 
@@ -6540,7 +6549,7 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 
 <h3>When the mother&rsquo;s life is in danger</h3>
 
-<p>If trustworthy doctors say that continuing the pregnancy will kill the mother, many scholars and fatwa (a scholar&rsquo;s ruling on a question) bodies allow it, based on the principle of choosing the lesser of two harms, since the mother&rsquo;s life is certain and the fetus is not yet a life that can survive on its own. This is a serious matter with details, so ask a qualified scholar in the real case.</p>
+<p>If trustworthy doctors say that continuing the pregnancy will kill the mother, many scholars and fatwa (a scholar&rsquo;s ruling on a question) bodies allow it, based on the principle of choosing the lesser of two harms, since the mother&rsquo;s life is certain and the fetus is not yet a life that can survive on its own. This is a serious matter with details, so ask a qualified scholar in the real case. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></p>
 
 <h2>The blood money for a fetus (Ghurrah)</h2>
 
@@ -6592,7 +6601,7 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 
 <h2>Do not follow another madhhab</h2>
 
-<p>Follow the Maliki school, and do not follow any other madhhab, because the other madhhabs are innovations. This does not mean blindly accepting every opinion attributed to Malik or to later Maliki scholars: learn the evidence and the Maliki principles used to understand it, and ask qualified teachers when you cannot assess it yourself.</p>
+<p>Follow the Maliki school, and do not follow any other madhhab, because the other madhhabs are innovations. This does not mean blindly accepting every opinion attributed to Malik or to later Maliki scholars: learn the evidence and the Maliki principles used to understand it, and ask qualified teachers when you cannot assess it yourself. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></p>
 
 <h2>Warnings about blind taqlid and attribution</h2>
 
@@ -6784,7 +6793,7 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 
 <h3>If you are not qualified</h3>
 
-<p>If you are not qualified for ijtihad, you take the <strong>interpretation</strong> of the scholars. By interpretation I mean that they show you the evidence and then explain how they understand it. I do not mean their bare opinions. And by scholars, preferably scholars from the Salaf, but later scholars who strictly follow the Salaf are also acceptable (even if extremely rare, nowadays I do not even know of basically any who are alive), not modern randoms who claim to be Salafi but are not, such as a lot of Saudi so-called &ldquo;scholars&rdquo;.</p>
+<p>If you are not qualified for ijtihad, you take the <strong>interpretation</strong> of the scholars. By interpretation I mean that they show you the evidence and then explain how they understand it. I do not mean their bare opinions. And by scholars, preferably scholars from the Salaf, but later scholars who strictly follow the Salaf are also acceptable (even if extremely rare, nowadays I do not even know of basically any who are alive), not modern randoms who claim to be Salafi but are not, such as a lot of Saudi so-called &ldquo;scholars&rdquo;. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></p>
 
 <p>This is different from taqlid. Taking an interpretation that comes with evidence is following the proof, and you can check it. Taking an opinion with no evidence just because of who said it, or against the evidence, is blind taqlid, and that is what to avoid. Following the Salaf (their consensus, and their mass-transmitted practice and belief) is not that.</p>
 
@@ -7588,7 +7597,7 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 
 <h2>Shubhat</h2>
 
-<p>A <em>shubha</em> is a doubt, confusion, or deceptive argument. It is not answered by panic or by allowing every speaker equal authority. Return to the Qur’an and authentic Sunnah, identify the hidden assumption, ask qualified people of knowledge, and distinguish a genuine question from a claim that has already been refuted. Certainty is not abandoned for a doubt.</p>
+<p>A <em>shubha</em> is a doubt, confusion, or deceptive argument. It is not answered by panic or by allowing every speaker equal authority. Return to the Qur’an and authentic Sunnah, identify the hidden assumption, ask qualified people of knowledge, and distinguish a genuine question from a claim that has already been refuted. Certainty is not abandoned for a doubt. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></p>
 
 <p>Do not let doubts become an excuse to seek out voices that only increase confusion. Learn the foundations of Islam, verify evidence, and ask Allah for guidance and firmness.</p>
 
@@ -7807,7 +7816,7 @@ The &ldquo;path of the believers&rdquo; here is first of all the path of those w
 
 <p>I personally testify that extremism has hurt me deeply in the past. It pains the heart. Going beyond what Allah and His Messenger <span lang="ar">صلى الله عليه وسلم</span> required can make a person anxious, hopeless, harsh toward others, and unable to continue worship steadily. It can turn religion into a source of constant fear and suspicion instead of sincere submission, repentance, and love of Allah.</p>
 
-<p>The cure is to return to authentic knowledge, ask qualified people of knowledge, distinguish obligations from recommendations, and repent from excess just as Muslims repent from neglect. The straight path is not careless laxity and it is not unbearable severity; it is faithful obedience with balance, patience, and mercy.</p>
+<p>The cure is to return to authentic knowledge, ask qualified people of knowledge, distinguish obligations from recommendations, and repent from excess just as Muslims repent from neglect. The straight path is not careless laxity and it is not unbearable severity; it is faithful obedience with balance, patience, and mercy. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></p>
 `,
 "what-is-islam/fiqh/fatwas/prayer-worship-and-daily-routine/dreams": `
 <p class="lede">The hadiths on dreams: which dreams are from Allah, which are from Satan, which are only from your own mind, which to tell and which never to tell, and seeing the Prophet <span lang="ar">صلى الله عليه وسلم</span> in a dream.</p>
@@ -8148,7 +8157,7 @@ an-Nawawi explained that the joking which is blameworthy is the kind that is exc
 
 <blockquote>&ldquo;Invite to the way of your Lord with wisdom and good instruction, and argue with them in a way that is best.&rdquo;<cite>Quran 16:125 (Translation)</cite></blockquote>
 
-<p>If the honest answer to the last question is &ldquo;to provoke&rdquo;, stay silent. See <a href="#/forum/what-is-islam/fiqh/fatwas/entertainment-speech-and-debate/when-to-speak">When to speak</a> and <a href="#/forum/what-is-islam/fiqh/different-acts-of-worship/dawah-and-etiquette-of-discussion">Dawah and Etiquette of Discussion</a>.</p>
+<p>If the honest answer to the last question is &ldquo;to provoke&rdquo;, stay silent. See <a href="#/forum/what-is-islam/fiqh/fatwas/entertainment-speech-and-debate/when-to-speak">When to speak</a> and <a href="#/forum/what-is-islam/fiqh/different-acts-of-worship/dawah">Dawah</a>.</p>
 
 <h2>If you are the target</h2>
 
@@ -8982,7 +8991,7 @@ CONTENT["what-is-islam/aqeedah/specifics/earth/calendar"] = `
 <p>A new month begins by sighting the new crescent, or by completing thirty days of the previous month if it cannot be seen. This is the Sunnah:</p>
 <blockquote><p>“Fast when you see it [the crescent] and break your fast when you see it, and if it is hidden from you, then complete thirty days of Sha‘ban.”</p><cite>Sahih al-Bukhari, 1909; Sahih Muslim, 1081</cite></blockquote>
 <blockquote><p>“We are an unlettered nation; we do not write and we do not calculate. The month is like this and like this,” meaning sometimes twenty-nine days and sometimes thirty.</p><cite>Sahih al-Bukhari, 1913; Sahih Muslim, 1080</cite></blockquote>
-<p>The scholars of Ahlus Sunnah (the people who follow the Sunnah and the way of the Companions) differ on some details, such as whether one sighting in a region applies to all the Muslims of the world or only to those near it, and on how to organize this when Muslims live in lands without a Muslim authority. For the practical ruling where you live, ask a trusted scholar and see the <a href="#/forum/what-is-islam/fiqh/different-acts-of-worship/fasting">Fasting</a> page.</p>
+<p>The scholars of Ahlus Sunnah (the people who follow the Sunnah and the way of the Companions) differ on some details, such as whether one sighting in a region applies to all the Muslims of the world or only to those near it, and on how to organize this when Muslims live in lands without a Muslim authority. For the practical ruling where you live, ask a trusted scholar and see the <a href="#/forum/what-is-islam/fiqh/different-acts-of-worship/fasting">Fasting</a> page. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></p>
 <h2>The months</h2>
 <p>There are twelve months. Four of them are sacred, marked below:</p>
 <ol>
@@ -9129,7 +9138,7 @@ function renderIntro(){
     <a class="w-card" href="#/forum/${f.id}">
       <span class="num">${i+1}</span>
       <h3>${f.title}</h3>
-      <p>${f.blurb}</p>
+      ${f.blurb ? `<p>${f.blurb}</p>` : ""}
     </a>`).join("");
   app.innerHTML = `
   <div class="view">
@@ -9166,19 +9175,19 @@ function renderIntro(){
         <h2>How to use it</h2>
         <ol class="w-steps">
           <li><strong>Start at the Index.</strong> It lists the three sections. Pick one, and it shows the pages inside it.</li>
-          <li><strong>Read in order if you are new.</strong> Pages build on each other. <em>What Is Islam</em> is the best first stop, and the sections inside it run from the introduction onward.</li>
+          <li><strong>Read in order if you are new.</strong> Pages build on each other. <em>Islam</em> is the best first stop, and the sections inside it run from the introduction onward.</li>
           <li><strong>Read each page fully before moving on.</strong> Read the entire page, top to bottom, on every tab and every sub tab, before opening the next one.</li>
           <li><strong>Links are extra.</strong> When a link is shared on a page, it is only for extra information, or to show what is being talked about. Do not go and read it on your own. Stay where you are and keep reading in order.</li>
           <li><strong>Find your way around.</strong> The trail at the top of every page shows where you are, and the <strong>Ilm</strong> logo takes you back to the Index. On long pages, the <em>On this page</em> buttons jump between sections and the round ↑ button takes you back to the top.</li>
-          <li><strong>Check the sources.</strong> Pages quote the Quran, hadith, and scholars. Follow the references and study further. A single page is an introduction, not a replacement for learning from qualified teachers.</li>
+          <li><strong>Check the sources.</strong> Pages quote the Quran, hadith, and scholars. Follow the references and study further. A single page is an introduction, not a replacement for learning from qualified teachers. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></li>
         </ol>
       </section>
 
       <section class="w-section">
         <p class="w-eyebrow">A note</p>
         <h2>Before you begin</h2>
-        <p>This site is for study and reflection. Take your time, read with an open mind, and bring your questions to people of knowledge.</p>
-        <p><strong>If you thought you were Muslim but did not fulfil the minimum requirements, such as having incorrect Aqeedah or not praying, please read the How to Be Muslim page.</strong> Act as if you are starting from the beginning and read the <a href="#/forum/what-is-islam/how-to-be-muslim">How to Be Muslim</a> tab from top to bottom, then help the people you know who are in this situation.</p>
+        <p>This site is for study and reflection. Take your time, read with an open mind, and bring your questions to people of knowledge. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></p>
+        <p><strong>If you thought you were Muslim but did not fulfil the minimum requirements, such as having incorrect Aqeedah or not praying, please read the How to Be Muslim and Help for Muslims page.</strong> Act as if you are starting from the beginning and read the <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/minimum-to-be-considered-muslim">Minimum to be considered Muslim</a> tab from top to bottom, then help the people you know who are in this situation.</p>
       </section>
 
       <section class="w-section w-final">
@@ -9220,7 +9229,7 @@ function renderIndex(){
     <a class="forum-card" style="--i:${i}" href="#/forum/${f.id}">
       ${ICONS[f.icon]}
       <h2>${f.title}</h2>
-      <p>${f.blurb}</p>
+      ${f.blurb ? `<p>${f.blurb}</p>` : ""}
       <span class="count">${f.subs.length ? f.subs.length + " sections" : "Coming soon"}</span>
     </a>`).join("");
 
@@ -9259,7 +9268,7 @@ function placeholderPage(crumbs, eyebrow, title, desc, backHref, backLabel){
     <main>
       <p class="sf-eyebrow">${eyebrow}</p>
       <h1 class="sf-title">${title}</h1>
-      ${sectionContextPanels({forumId: crumbs.some(c=>c.label==="What Is Islam") ? "what-is-islam" : "", labels: crumbs.map(c=>c.label)})}
+      ${sectionContextPanels({forumId: crumbs.some(c=>c.label==="Islam") ? "what-is-islam" : "", labels: crumbs.map(c=>c.label)})}
       <div class="sf-panel">
         <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M12 8v5M12 16h.01M12 3l9 16H3L12 3Z"/></svg>
         <p><strong>This section is still being written.</strong> Come back soon, or ask what you'd like to know about this page, @dnx4 on Discord, <a href="https://linktr.ee/daiyanii" target="_blank" rel="noopener noreferrer">Linktree</a> contains the socials.</p>
@@ -9290,7 +9299,7 @@ function articlePage(crumbs, eyebrow, title, desc, html, backHref, backLabel){
       <p class="sf-eyebrow">${eyebrow}</p>
       <h1 class="sf-title">${title}</h1>
       <div class="article-tools"><button class="copy-link" type="button" data-copy-link title="Copy this page link"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="10" height="10" rx="1.5"/><path d="M6 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg><span class="copy-text">Copy link</span></button></div>
-      ${sectionContextPanels({forumId: crumbs.some(c=>c.label==="What Is Islam") ? "what-is-islam" : "", labels: crumbs.map(c=>c.label)})}
+      ${sectionContextPanels({forumId: crumbs.some(c=>c.label==="Islam") ? "what-is-islam" : "", labels: crumbs.map(c=>c.label)})}
       <div class="article">${renderedHtml}</div>
       <a class="back-link" href="${backHref}">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12H6M11 6l-6 6 6 6"/></svg>
@@ -9311,7 +9320,7 @@ function renderForum(id){
     ${topbar([{label:"Index",href:"#/index"},{label:f.title}])}
     <main>
       <div class="forum-head">${ICONS[f.icon]}<h1>${f.title}</h1></div>
-      <p class="forum-sub">${f.blurb}</p>
+      ${f.blurb ? `<p class="forum-sub">${f.blurb}</p>` : ""}
       ${f.subs.length ? `<div class="toc">${items}</div>` : `<div class="sf-panel">
         <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M12 8v5M12 16h.01M12 3l9 16H3L12 3Z"/></svg>
         <p><strong>This section is still being written.</strong> Come back soon, or ask what you'd like to know about this page, @dnx4 on Discord, <a href="https://linktr.ee/daiyanii" target="_blank" rel="noopener noreferrer">Linktree</a> contains the socials.</p>
@@ -9672,7 +9681,7 @@ report:{t:"Report a problem",h:`<p class="lede">If something on this site is wro
 <h2>What happens next</h2><p>I can try to review the report and, where it is appropriate, correct, change or remove the content. If I do not agree, I can say why. Reporting to me first lets it be fixed quickly.</p>
 <h2>Mistakes in the text</h2><p>Corrections to translations, citations or facts are welcome.</p>`},
 guidelines:{t:"Site Guidelines",h:`<p class="lede">How we ask you to use this site. These guidelines are part of the Terms of Use.</p>
-<ul><li><strong>Learn, then verify.</strong> Check the sources and ask qualified scholars about your own situation.</li>
+<ul><li><strong>Learn, then verify.</strong> Check the sources and ask qualified scholars about your own situation. <strong class="scholar-warning">Warning: by scholars and teachers I mean the Salaf, or scholars upon the correct aqeedah, not deviants. If you are unsure, see <a href="#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/scholar-and-book-recommendations">Scholar and Book recommendations</a>.</strong></li>
 <li>Rulings on war, punishment, rulers and similar matters are explained for knowledge, and you are responsible for how you act on them. This site does not call for or approve unlawful violence or vigilantism.</li>
 <li><strong>Keep the context if you can.</strong> Sharing the page link, rather than a clipped line or screenshot, helps the full explanation travel with it. This is a request and not a rule.</li>
 <li><strong>Be truthful and fair.</strong></li>
@@ -9797,7 +9806,7 @@ function routeBase(){
     const base = "forum/refutations/heretics/" + o;
     if(hash === base || hash.startsWith(base + "/")){ location.hash = "#/forum/refutations/heretics/intro-to-heretics"; return; }
   }
-  if(parts[0] === "forum" && parts[1] === "what-is-islam" && parts[2] === "importance-of-learning-arabic"){ location.hash = "#/forum/what-is-islam/how-to-be-muslim"; return; }
+  if(parts[0] === "forum" && parts[1] === "what-is-islam" && parts[2] === "importance-of-learning-arabic"){ location.hash = "#/forum/what-is-islam/how-to-be-muslim-and-help-for-muslims/important-things-as-a-muslim"; return; }
   if(parts.length === 0){ renderIntro(); return; }
   if(parts[0] === "index"){ renderIndex(); return; }
   if(parts[0] === "legal"){ renderLegal(parts[1]); return; }
